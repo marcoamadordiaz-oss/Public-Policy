@@ -1,0 +1,439 @@
+
+==================================================================
+ARCHIVO: URGENCIAS_2012.csv  |  1628 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=0  tab=0  punto_coma=25 
+Delimitador probable: punto_coma 
+Línea 1 (cruda): "304332";"VZSSA007573";"0006914";"2012-10-25 00:00:00";"13";"3";"2";"30";"209";"8 ";"2";"2";"3";"4";"";"N309";"";"";"";"2012-10-25 00:00:00";"0";"10";"15";"35";"15";"55" 
+Línea 2 (cruda): "304333";"VZSSA007573";"0006915";"2012-10-25 00:00:00";"57";"3";"2";"30";"209";"8 ";"2";"2";"3";"4";"";"J459";"";"";"";"2012-10-25 00:00:00";"1";"10";"15";"55";"16";"05" 
+Columnas ( 26 ):
+   V1, V2, V3, V4, V5, V6, V7, V8, V9, V10, V11, V12, V13, V14, V15, V16, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26 
+       V1          V2      V3                  V4     V5     V6     V7     V8     V9
+   <char>      <char>  <char>              <char> <char> <char> <char> <char> <char>
+1: 304332 VZSSA007573 0006914 2012-10-25 00:00:00     13      3      2     30    209
+2: 304333 VZSSA007573 0006915 2012-10-25 00:00:00     57      3      2     30    209
+3: 304334 VZSSA007573 0006916 2012-10-25 00:00:00     47      3      1     30    209
+      V10    V11    V12    V13    V14    V15    V16    V17    V18    V19
+   <char> <char> <char> <char> <char> <char> <char> <char> <char> <char>
+1:     8       2      2      3      4          N309                     
+2:     8       2      2      3      4          J459                     
+3:     0       2      2      3      4          N309                     
+                   V20    V21    V22    V23    V24    V25    V26
+                <char> <char> <char> <char> <char> <char> <char>
+1: 2012-10-25 00:00:00      0     10     15     35     15     55
+2: 2012-10-25 00:00:00      1     10     15     55     16     05
+3: 2012-10-25 00:00:00      1     10     16     55     17     15
+Posibles CLUES:  
+Posibles fechas:  
+Posibles diagnóstico:  
+Posibles edad:   | entidad:  
+
+==================================================================
+ARCHIVO: URGENCIAS_2013.csv  |  1729 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=0  tab=0  punto_coma=25 
+Delimitador probable: punto_coma 
+Línea 1 (cruda): "2714681";"GTSSA000585";"0000200 ";"2013-08-31 00:00:00";"38";"3";"2";"11";"011";"8 ";"3";"";"9";"4";"";"K291";"";"";"";"2013-08-31 00:00:00";"0";"9";"11";"20";"11";"40" 
+Línea 2 (cruda): "2714682";"GTSSA000585";"0000200 ";"2013-10-02 00:00:00";"6";"3";"1";"11";"011";"0 ";"1";"1";"1";"4";"";"T632";"";"";"";"2013-10-02 00:00:00";"2";"10";"16";"30";"18";"30" 
+Columnas ( 26 ):
+   V1, V2, V3, V4, V5, V6, V7, V8, V9, V10, V11, V12, V13, V14, V15, V16, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26 
+        V1          V2       V3                  V4     V5     V6     V7     V8     V9
+    <char>      <char>   <char>              <char> <char> <char> <char> <char> <char>
+1: 2714681 GTSSA000585 0000200  2013-08-31 00:00:00     38      3      2     11    011
+2: 2714682 GTSSA000585 0000200  2013-10-02 00:00:00      6      3      1     11    011
+3: 2714684 GTSSA000585 0000200  2013-12-02 00:00:00     18      3      2     11    011
+      V10    V11    V12    V13    V14    V15    V16    V17    V18    V19
+   <char> <char> <char> <char> <char> <char> <char> <char> <char> <char>
+1:     8       3             9      4          K291                     
+2:     0       1      1      1      4          T632                     
+3:     0       2      2      3      4          Z349                     
+                   V20    V21    V22    V23    V24    V25    V26
+                <char> <char> <char> <char> <char> <char> <char>
+1: 2013-08-31 00:00:00      0      9     11     20     11     40
+2: 2013-10-02 00:00:00      2     10     16     30     18     30
+3: 2013-12-02 00:00:00      0     12     21     30     21     50
+Posibles CLUES:  
+Posibles fechas:  
+Posibles diagnóstico:  
+Posibles edad:   | entidad:  
+
+==================================================================
+ARCHIVO: URGENCIAS_2014.csv  |  1823.1 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=0  tab=0  punto_coma=25 
+Delimitador probable: punto_coma 
+Línea 1 (cruda): "10557028";"ZSSSA012853";"00002759";"2014-01-16 00:00:00";"19";"3";"2";"32";"024";"8";"2";"3";"9";"4";"";"O234";"";"";"";"2014-01-16 00:00:00";"0";"1";"15";"18";"15";"33" 
+Línea 2 (cruda): "10557029";"ZSSSA012853";"00002760";"2014-01-16 00:00:00";"35";"3";"2";"32";"024";"8";"2";"3";"9";"4";"";"O996";"";"";"";"2014-01-16 00:00:00";"0";"1";"15";"34";"15";"49" 
+Columnas ( 26 ):
+   V1, V2, V3, V4, V5, V6, V7, V8, V9, V10, V11, V12, V13, V14, V15, V16, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26 
+         V1          V2       V3                  V4     V5     V6     V7     V8     V9
+     <char>      <char>   <char>              <char> <char> <char> <char> <char> <char>
+1: 10557028 ZSSSA012853 00002759 2014-01-16 00:00:00     19      3      2     32    024
+2: 10557029 ZSSSA012853 00002760 2014-01-16 00:00:00     35      3      2     32    024
+3: 10557030 ZSSSA012853 00002761 2014-01-16 00:00:00     10      3      1     32    054
+      V10    V11    V12    V13    V14    V15    V16    V17    V18    V19
+   <char> <char> <char> <char> <char> <char> <char> <char> <char> <char>
+1:      8      2      3      9      4          O234                     
+2:      8      2      3      9      4          O996                     
+3:      8      2      2      9      3          S022                     
+                   V20    V21    V22    V23    V24    V25    V26
+                <char> <char> <char> <char> <char> <char> <char>
+1: 2014-01-16 00:00:00      0      1     15     18     15     33
+2: 2014-01-16 00:00:00      0      1     15     34     15     49
+3: 2014-01-16 00:00:00      1      1     15     49     16     00
+Posibles CLUES:  
+Posibles fechas:  
+Posibles diagnóstico:  
+Posibles edad:   | entidad:  
+
+==================================================================
+ARCHIVO: URGENCIAS_2015.CSV  |  1302.9 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=25  pipe=0  tab=0  punto_coma=0 
+Delimitador probable: coma 
+Línea 1 (cruda): ID,CLUES,FOLIO,FECHAALTA,EDAD,CVEEDAD,SEXO,ENTRESIDENCIA,MUNRESIDENCIA,DERHAB,TIPOURGENCIA,MOTATE,TIPOCAMA,ENVIADOA,MP,AFECPRIN,IRA,PLANEDA,SOBRESEDA,FECHAINGRESO,HORASESTANCIA,MES_ESTADISTICO,HORAINIATE,MININIATE,HORATERATE,MINTERATE 
+Línea 2 (cruda): 1641,CCSSA017670,00001138,2015-10-28 00:00:00,31,3,2,04,002,0,1,3,1,1,,O809,,,,2015-10-28 00:00:00,1,11,14,20,15,00 
+Columnas ( 26 ):
+   ID, CLUES, FOLIO, FECHAALTA, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, FECHAINGRESO, HORASESTANCIA, MES_ESTADISTICO, HORAINIATE, MININIATE, HORATERATE, MINTERATE 
+       ID       CLUES    FOLIO           FECHAALTA   EDAD CVEEDAD   SEXO ENTRESIDENCIA
+   <char>      <char>   <char>              <char> <char>  <char> <char>        <char>
+1:   1641 CCSSA017670 00001138 2015-10-28 00:00:00     31       3      2            04
+2:   1642 CCSSA017670 00001138 2015-12-13 00:00:00     85       3      2            04
+3:   1643 CCSSA017670 00001139 2015-01-04 00:00:00     18       3      2            04
+   MUNRESIDENCIA DERHAB TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA
+          <char> <char>       <char> <char>   <char>   <char> <char>   <char> <char>
+1:           002      0            1      3        1        1            O809       
+2:           002      0            2      2        3        2            E149       
+3:           002      0            2      2        3        4            L509       
+   PLANEDA SOBRESEDA        FECHAINGRESO HORASESTANCIA MES_ESTADISTICO HORAINIATE
+    <char>    <char>              <char>        <char>          <char>     <char>
+1:                   2015-10-28 00:00:00             1              11         14
+2:                   2015-12-13 00:00:00             1              12         12
+3:                   2015-01-04 00:00:00             0               1         09
+   MININIATE HORATERATE MINTERATE
+      <char>     <char>    <char>
+1:        20         15        00
+2:        50         13        10
+3:        15         09        30
+Posibles CLUES: CLUES 
+Posibles fechas: FECHAALTA FECHAINGRESO 
+    FECHAALTA ejemplos: 2015-10-28 00:00:00 2015-12-13 00:00:00 2015-01-04 00:00:00 2015-02-03 00:00:00 
+    FECHAINGRESO ejemplos: 2015-10-28 00:00:00 2015-12-13 00:00:00 2015-01-04 00:00:00 2015-02-03 00:00:00 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: O809 E149 L509 L039 S420 R100 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2016.csv  |  1416.7 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=25  tab=0  punto_coma=0 
+Delimitador probable: pipe 
+Línea 1 (cruda): ID|CLUES|FOLIO|FECHAALTA|EDAD|CVEEDAD|SEXO|ENTRESIDENCIA|MUNRESIDENCIA|DERHAB|TIPOURGENCIA|MOTATE|TIPOCAMA|ENVIADOA|MP|AFECPRIN|IRA|PLANEDA|SOBRESEDA|FECHAINGRESO|HORASESTANCIA|MES_ESTADISTICO|HORAINIATE|MININIATE|HORATERATE|MINTERATE 
+Línea 2 (cruda): 1|CCSSA000544|00000754|2016-11-24 00:00:00.000|44|3|2|04|004|8|2|2|3|4|8|A029|8|8|0|2016-11-24 00:00:00.000|0|11|17|00|17|15 
+Columnas ( 26 ):
+   ID, CLUES, FOLIO, FECHAALTA, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, FECHAINGRESO, HORASESTANCIA, MES_ESTADISTICO, HORAINIATE, MININIATE, HORATERATE, MINTERATE 
+       ID       CLUES    FOLIO               FECHAALTA   EDAD CVEEDAD   SEXO
+   <char>      <char>   <char>                  <char> <char>  <char> <char>
+1:      1 CCSSA000544 00000754 2016-11-24 00:00:00.000     44       3      2
+2:      2 CCSSA000544 00000755 2016-11-21 00:00:00.000     24       3      1
+3:      3 CCSSA000544 00000755 2016-11-24 00:00:00.000     26       3      2
+   ENTRESIDENCIA MUNRESIDENCIA DERHAB TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP
+          <char>        <char> <char>       <char> <char>   <char>   <char> <char>
+1:            04           004      8            2      2        3        4      8
+2:            04           004      0            2      1        3        3      8
+3:            04           004      8            2      1        3        4      8
+   AFECPRIN    IRA PLANEDA SOBRESEDA            FECHAINGRESO HORASESTANCIA
+     <char> <char>  <char>    <char>                  <char>        <char>
+1:     A029      8       8         0 2016-11-24 00:00:00.000             0
+2:     T009      8       8         0 2016-11-21 00:00:00.000             0
+3:     T634      8       8         0 2016-11-24 00:00:00.000             1
+   MES_ESTADISTICO HORAINIATE MININIATE HORATERATE MINTERATE
+            <char>     <char>    <char>     <char>    <char>
+1:              11         17        00         17        15
+2:              11         06        00         06        20
+3:              11         15        55         17        00
+Posibles CLUES: CLUES 
+Posibles fechas: FECHAALTA FECHAINGRESO 
+    FECHAALTA ejemplos: 2016-11-24 00:00:00.000 2016-11-21 00:00:00.000 2016-11-22 00:00:00.000 2016-11-25 00:00:00.000 
+    FECHAINGRESO ejemplos: 2016-11-24 00:00:00.000 2016-11-21 00:00:00.000 2016-11-22 00:00:00.000 2016-11-25 00:00:00.000 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: A029 T009 T634 S029 Z340 S018 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2017.csv  |  1140.2 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=37  tab=0  punto_coma=0 
+Delimitador probable: pipe 
+Línea 1 (cruda): ID|CLUES|FECHAALTA|EDAD|CVEEDAD|SEXO|ENTRESIDENCIA|MUNRESIDENCIA|DERHAB|TIPOURGENCIA|MOTATE|TIPOCAMA|ENVIADOA|MP|AFECPRIN|IRA|PLANEDA|SOBRESEDA|FECHAINGRESO|HORASESTANCIA|MES_ESTADISTICO|HORAINIATE|MININIATE|HORATERATE|MINTERATE|FEC_NAC|LENINDIGENA|HABLAESP|CONIND|HABLAIND|ENTNAC|GRATUIDAD|LOCESP|ATEPREHO|TRASTRAN|CLUREF|CLUTRAN|MUJEREDADFER 
+Línea 2 (cruda): 1653676|DFSSA017886|2017-11-12 00:00:00|20|3|2|09|010|0|2|3|3|4||O471||||2017-11-12 00:00:00|0|11|02|30|02|50||||||||||||| 
+Columnas ( 38 ):
+   ID, CLUES, FECHAALTA, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, FECHAINGRESO, HORASESTANCIA, MES_ESTADISTICO, HORAINIATE, MININIATE, HORATERATE, MINTERATE, FEC_NAC, LENINDIGENA, HABLAESP, CONIND, HABLAIND, ENTNAC, GRATUIDAD, LOCESP, ATEPREHO, TRASTRAN, CLUREF, CLUTRAN, MUJEREDADFER 
+        ID       CLUES           FECHAALTA   EDAD CVEEDAD   SEXO ENTRESIDENCIA
+    <char>      <char>              <char> <char>  <char> <char>        <char>
+1: 1653676 DFSSA017886 2017-11-12 00:00:00     20       3      2            09
+2: 1653677 DFSSA017886 2017-04-30 00:00:00     22       3      1            09
+3: 1653678 DFSSA017886 2017-11-12 00:00:00     33       3      2            09
+   MUNRESIDENCIA DERHAB TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA
+          <char> <char>       <char> <char>   <char>   <char> <char>   <char> <char>
+1:           010      0            2      3        3        4            O471       
+2:           010      0            1      2        3        4            Z049       
+3:           010      0            2      3        3        1            O623       
+   PLANEDA SOBRESEDA        FECHAINGRESO HORASESTANCIA MES_ESTADISTICO HORAINIATE
+    <char>    <char>              <char>        <char>          <char>     <char>
+1:                   2017-11-12 00:00:00             0              11         02
+2:                   2017-04-30 00:00:00             0               4         10
+3:                   2017-11-12 00:00:00             0              11         03
+   MININIATE HORATERATE MINTERATE FEC_NAC LENINDIGENA HABLAESP CONIND HABLAIND ENTNAC
+      <char>     <char>    <char>  <char>      <char>   <char> <char>   <char> <char>
+1:        30         02        50                                                    
+2:        00         10        15                                                    
+3:        00         03        20                                                    
+   GRATUIDAD LOCESP ATEPREHO TRASTRAN CLUREF CLUTRAN MUJEREDADFER
+      <char> <char>   <char>   <char> <char>  <char>       <char>
+1:                                                               
+2:                                                               
+3:                                                               
+Posibles CLUES: CLUES 
+Posibles fechas: FECHAALTA FECHAINGRESO FEC_NAC 
+    FECHAALTA ejemplos: 2017-11-12 00:00:00 2017-04-30 00:00:00 2017-05-29 00:00:00 2017-06-27 00:00:00 
+    FECHAINGRESO ejemplos: 2017-11-12 00:00:00 2017-04-30 00:00:00 2017-05-29 00:00:00 2017-06-27 00:00:00 
+    FEC_NAC ejemplos:  
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: O471 Z049 O623 A099 Z349 I678 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA ENTNAC 
+
+==================================================================
+ARCHIVO: URGENCIAS_2018.csv  |  1034.3 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=24  pipe=0  tab=0  punto_coma=0 
+Delimitador probable: coma 
+Línea 1 (cruda): ID,CLUES,FECHAALTA,EDAD,CVEEDAD,SEXO,ENTRESIDENCIA,MUNRESIDENCIA,DERHAB,TIPOURGEN,MOTATE,TIPOCAMA,ENVIADOA,MP,AFECPRIN,IRA,PLANEDA,SOBRESEDA,FECHAINGRESO,HORASESTANCIA,MES_ESTADISTICO,HORAINIATE,MININIATE,HORATERATE,MINTAREATE 
+Línea 2 (cruda): 645446,PLSSA000834,2018-01-30 00:00:00.000,47,3,2,21,044,8 ,2,2,3,4,8,N61X,8,8,0,2018-01-30 00:00:00.000,0,1,19,35,20,10 
+Columnas ( 25 ):
+   ID, CLUES, FECHAALTA, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGEN, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, FECHAINGRESO, HORASESTANCIA, MES_ESTADISTICO, HORAINIATE, MININIATE, HORATERATE, MINTAREATE 
+       ID       CLUES               FECHAALTA   EDAD CVEEDAD   SEXO ENTRESIDENCIA
+   <char>      <char>                  <char> <char>  <char> <char>        <char>
+1: 645446 PLSSA000834 2018-01-30 00:00:00.000     47       3      2            21
+2: 645447 PLSSA000834 2018-01-31 00:00:00.000     15       3      1            21
+3: 645448 PLSSA000834 2018-02-02 00:00:00.000      1       3      2            21
+   MUNRESIDENCIA DERHAB TIPOURGEN MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA
+          <char> <char>    <char> <char>   <char>   <char> <char>   <char> <char>  <char>
+1:           044      8         2      2        3        4      8     N61X      8       8
+2:           212      8         2      2        3        4      8     J00X      8       8
+3:           044      8         2      2        3        4      8     J00X      1       8
+   SOBRESEDA            FECHAINGRESO HORASESTANCIA MES_ESTADISTICO HORAINIATE MININIATE
+      <char>                  <char>        <char>          <char>     <char>    <char>
+1:         0 2018-01-30 00:00:00.000             0               1         19        35
+2:         0 2018-01-31 00:00:00.000             0               1         16        15
+3:         0 2018-02-02 00:00:00.000             0               2         15        40
+   HORATERATE MINTAREATE
+       <char>     <char>
+1:         20         10
+2:         16         35
+3:         16         00
+Posibles CLUES: CLUES 
+Posibles fechas: FECHAALTA FECHAINGRESO 
+    FECHAALTA ejemplos: 2018-01-30 00:00:00.000 2018-01-31 00:00:00.000 2018-02-02 00:00:00.000 2018-02-03 00:00:00.000 
+    FECHAINGRESO ejemplos: 2018-01-30 00:00:00.000 2018-01-31 00:00:00.000 2018-02-02 00:00:00.000 2018-02-03 00:00:00.000 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: N61X J00X J029 N72X N189 O235 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2019.csv  |  856.8 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=24  pipe=0  tab=0  punto_coma=0 
+Delimitador probable: coma 
+Línea 1 (cruda): ID,CLUES,FECHAALTA,EDAD,CVEEDAD,SEXO,ENTRESIDENCIA,MUNRESIDENCIA,DERHAB,TIPOURGENCIA,MOTATE,TIPOCAMA,ENVIADOA,MP,AFECPRIN,IRA,PLANEDA,SOBRESEDA,FECHAINGRESO,HORASESTANCIA,MES_ESTADISTICO,HORAINIATE,MININIATE,HORATERATE,MINTERATE 
+Línea 2 (cruda): 30565,BCSSA000440,2019-06-27,22,3,2,02,002,0,2,2,3,4,8,R69X,8,8,0,2019-06-27,1,6,22,51,23,57 
+Columnas ( 25 ):
+   ID, CLUES, FECHAALTA, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, FECHAINGRESO, HORASESTANCIA, MES_ESTADISTICO, HORAINIATE, MININIATE, HORATERATE, MINTERATE 
+       ID       CLUES  FECHAALTA   EDAD CVEEDAD   SEXO ENTRESIDENCIA MUNRESIDENCIA DERHAB
+   <char>      <char>     <char> <char>  <char> <char>        <char>        <char> <char>
+1:  30565 BCSSA000440 2019-06-27     22       3      2            02           002      0
+2:  30575 BCSSA000440 2019-06-21     51       3      1            02           002      0
+3:  36826 BCSSA000440 2019-06-25      3       3      1            02           002      8
+   TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA SOBRESEDA
+         <char> <char>   <char>   <char> <char>   <char> <char>  <char>    <char>
+1:            2      2        3        4      8     R69X      8       8         0
+2:            2      2        3        4      8     R104      8       8         0
+3:            2      4        1        4      8     R568      8       8         0
+   FECHAINGRESO HORASESTANCIA MES_ESTADISTICO HORAINIATE MININIATE HORATERATE MINTERATE
+         <char>        <char>          <char>     <char>    <char>     <char>    <char>
+1:   2019-06-27             1               6         22        51         23        57
+2:   2019-06-21             0               6         21        24         22        08
+3:   2019-06-25             9               6         11        39         21        32
+Posibles CLUES: CLUES 
+Posibles fechas: FECHAALTA FECHAINGRESO 
+    FECHAALTA ejemplos: 2019-06-27 2019-06-21 2019-06-25 2019-06-29 
+    FECHAINGRESO ejemplos: 2019-06-27 2019-06-21 2019-06-25 2019-06-29 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: R69X R104 R568 Z519 C851 Z719 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2020.txt  |  535.4 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=22  tab=0  punto_coma=0 
+Delimitador probable: pipe 
+Línea 1 (cruda): ID|CLUES|fechaalta|EDAD|CVEEDAD|SEXO|ENTRESIDENCIA|MUNRESIDENCIA|DERHAB|TIPOURGENCIA|MOTATE|TIPOCAMA|ENVIADOA|MP|AFECPRIN|IRA|PLANEDA|SOBRESEDA|fechaingreso|HORASESTANCIA|MES_ESTADISTICO|hora_ingreso|hora_alta 
+Línea 2 (cruda): 1885|ASSSA000030|2020-01-04|83|5|1|01|001|11|1|2|3|4|8|J441|8|8|0|2020-01-04|02:38|1|11:34|14:12 
+Columnas ( 23 ):
+   ID, CLUES, fechaalta, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, fechaingreso, HORASESTANCIA, MES_ESTADISTICO, hora_ingreso, hora_alta 
+       ID       CLUES  fechaalta   EDAD CVEEDAD   SEXO ENTRESIDENCIA MUNRESIDENCIA DERHAB
+   <char>      <char>     <char> <char>  <char> <char>        <char>        <char> <char>
+1:   1885 ASSSA000030 2020-01-04     83       5      1            01           001     11
+2:   1886 ASSSA000030 2020-01-04      1       5      2            01           001     11
+3:   1887 ASSSA000030 2020-01-04     18       5      1            01           001      0
+   TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA SOBRESEDA
+         <char> <char>   <char>   <char> <char>   <char> <char>  <char>    <char>
+1:            1      2        3        4      8     J441      8       8         0
+2:            1      4        1        1      8     K591      8       8         0
+3:            1      1        3        4      8     S610      8       8         0
+   fechaingreso HORASESTANCIA MES_ESTADISTICO hora_ingreso hora_alta
+         <char>        <char>          <char>       <char>    <char>
+1:   2020-01-04         02:38               1        11:34     14:12
+2:   2020-01-04         00:39               1        11:54     12:33
+3:   2020-01-04         01:09               1        12:07     14:16
+Posibles CLUES: CLUES 
+Posibles fechas: fechaalta fechaingreso 
+    fechaalta ejemplos: 2020-01-04 2020-06-24 2020-01-03 2020-01-05 
+    fechaingreso ejemplos: 2020-01-04 2020-06-24 2020-01-03 2020-01-02 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: J441 K591 S610 N739 S202 S611 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2021.txt  |  561.7 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=22  tab=0  punto_coma=0 
+Delimitador probable: pipe 
+Línea 1 (cruda): ID|CLUES|FECHAALTA|EDAD|CVEEDAD|SEXO|ENTRESIDENCIA|MUNRESIDENCIA|DERHAB|TIPOURGENCIA|MOTATE|TIPOCAMA|ENVIADOA|MP|AFECPRIN|IRA|PLANEDA|SOBRESEDA|FECHAINGRESO|TIEMPO_ESTANCIA|MES_ESTADISTICO|HORA_INGRESO|HORA_ALTA 
+Línea 2 (cruda): 1|NLSSA014295|2021-11-14|6|4|1|19|999|99|2|9|3|6|8|Z932|8|8|NULL|2021-11-13|021:48|11|10:01|07:49 
+Columnas ( 23 ):
+   ID, CLUES, FECHAALTA, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, FECHAINGRESO, TIEMPO_ESTANCIA, MES_ESTADISTICO, HORA_INGRESO, HORA_ALTA 
+       ID       CLUES  FECHAALTA   EDAD CVEEDAD   SEXO ENTRESIDENCIA MUNRESIDENCIA DERHAB
+   <char>      <char>     <char> <char>  <char> <char>        <char>        <char> <char>
+1:      1 NLSSA014295 2021-11-14      6       4      1            19           999     99
+2:      2 NLSSA014295 2021-02-11      3       5      2            19           999     99
+3:      3 NLSSA014295 2021-09-25     20       5      2            19           999     99
+   TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA SOBRESEDA
+         <char> <char>   <char>   <char> <char>   <char> <char>  <char>    <char>
+1:            2      9        3        6      8     Z932      8       8      NULL
+2:            1      9        1        4      8     K590      8       8      NULL
+3:            2      9        3        6      8     Z321      8       8      NULL
+   FECHAINGRESO TIEMPO_ESTANCIA MES_ESTADISTICO HORA_INGRESO HORA_ALTA
+         <char>          <char>          <char>       <char>    <char>
+1:   2021-11-13          021:48              11        10:01     07:49
+2:   2021-02-11          000:39               2        12:11     12:50
+3:   2021-09-25          999:99               9        99:99     99:99
+Posibles CLUES: CLUES 
+Posibles fechas: FECHAALTA FECHAINGRESO 
+    FECHAALTA ejemplos: 2021-11-14 2021-02-11 2021-09-25 2021-09-30 
+    FECHAINGRESO ejemplos: 2021-11-13 2021-02-11 2021-09-25 2021-09-30 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: Z932 K590 Z321 Z518 Z349 R599 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2022-2024.csv  |  39.9 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=25  pipe=0  tab=0  punto_coma=0 
+Delimitador probable: coma 
+Línea 1 (cruda): "ID","CLUES","fechaalta","EDAD","CVEEDAD","SEXO","ENTRESIDENCIA","MUNRESIDENCIA","DERHAB","TIPOURGENCIA","MOTATE","TIPOCAMA","ENVIADOA","MP","AFECPRIN","IRA","PLANEDA","SOBRESEDA","fechaingreso","HORASESTANCIA","MES_ESTADISTICO","hora_ingreso","hora_alta","año","TIEMPO_ESTANCIA","CLUES_std" 
+Línea 2 (cruda): 244,"DFSSA004026","2022-01-01",9,5,1,99,998,"99",2,2,3,9,8,"J46X",8,"8","NULL","2022-01-01","99:99",1,"99:99","99:99",2022,NA,"DFSSA004026" 
+Columnas ( 26 ):
+   ID, CLUES, fechaalta, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, fechaingreso, HORASESTANCIA, MES_ESTADISTICO, hora_ingreso, hora_alta, año, TIEMPO_ESTANCIA, CLUES_std 
+       ID       CLUES  fechaalta   EDAD CVEEDAD   SEXO ENTRESIDENCIA MUNRESIDENCIA DERHAB
+   <char>      <char>     <char> <char>  <char> <char>        <char>        <char> <char>
+1:    244 DFSSA004026 2022-01-01      9       5      1            99           998     99
+2:    297 DFSSA004026 2022-01-07      2       5      2            99           998     99
+3:    722 DFSSA004026 2022-02-15     55       5      2            99           998     99
+   TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA SOBRESEDA
+         <char> <char>   <char>   <char> <char>   <char> <char>  <char>    <char>
+1:            2      2        3        9      8     J46X      8       8      NULL
+2:            2      2        3        9      8     J304      8       8      NULL
+3:            1      2        1        9      8     J948      8       8      NULL
+   fechaingreso HORASESTANCIA MES_ESTADISTICO hora_ingreso hora_alta    año
+         <char>        <char>          <char>       <char>    <char> <char>
+1:   2022-01-01         99:99               1        99:99     99:99   2022
+2:   2022-01-07         99:99               1        99:99     99:99   2022
+3:   2022-02-12         99:99               2        99:99     99:99   2022
+   TIEMPO_ESTANCIA   CLUES_std
+            <char>      <char>
+1:            <NA> DFSSA004026
+2:            <NA> DFSSA004026
+3:            <NA> DFSSA004026
+Posibles CLUES: CLUES CLUES_std 
+Posibles fechas: fechaalta fechaingreso 
+    fechaalta ejemplos: 2022-01-01 2022-01-07 2022-02-15 2022-03-13 
+    fechaingreso ejemplos: 2022-01-01 2022-01-07 2022-02-12 2022-03-11 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: J46X J304 J948 J189 J90X J128 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2025.txt  |  797.7 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=22  tab=0  punto_coma=0 
+Delimitador probable: pipe 
+Línea 1 (cruda): ID|CLUES|fechaalta|EDAD|CVEEDAD|SEXO|ENTRESIDENCIA|MUNRESIDENCIA|DERHAB|TIPOURGENCIA|MOTATE|TIPOCAMA|ENVIADOA|MP|AFECPRIN|IRA|PLANEDA|SOBRESEDA|fechaingreso|HORASESTANCIA|MES_ESTADISTICO|hora_ingreso|hora_alta 
+Línea 2 (cruda): 1|VZIMB002972|2025-10-12|11|5|1|30|109|1|2|2|3|4|8|R100|8|8|NULL|2025-10-11|000:30|10|23:45|00:15 
+Columnas ( 23 ):
+   ID, CLUES, fechaalta, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, fechaingreso, HORASESTANCIA, MES_ESTADISTICO, hora_ingreso, hora_alta 
+       ID       CLUES  fechaalta   EDAD CVEEDAD   SEXO ENTRESIDENCIA MUNRESIDENCIA DERHAB
+   <char>      <char>     <char> <char>  <char> <char>        <char>        <char> <char>
+1:      1 VZIMB002972 2025-10-12     11       5      1            30           109      1
+2:      2 VZIMB000254 2025-08-21     39       5      2            30           011     10
+3:      3 VZIMB003322 2025-10-07     19       5      2            30           205      1
+   TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA SOBRESEDA
+         <char> <char>   <char>   <char> <char>   <char> <char>  <char>    <char>
+1:            2      2        3        4      8     R100      8       8      NULL
+2:            2      2        3        4      8     J069      8       8      NULL
+3:            2      2        9        1      8     Z349      8       8      NULL
+   fechaingreso HORASESTANCIA MES_ESTADISTICO hora_ingreso hora_alta
+         <char>        <char>          <char>       <char>    <char>
+1:   2025-10-11        000:30              10        23:45     00:15
+2:   2025-08-21        000:15               8        13:10     13:25
+3:   2025-10-07        000:30              10        10:15     10:45
+Posibles CLUES: CLUES 
+Posibles fechas: fechaalta fechaingreso 
+    fechaalta ejemplos: 2025-10-12 2025-08-21 2025-10-07 2025-10-22 
+    fechaingreso ejemplos: 2025-10-11 2025-08-21 2025-10-07 2025-10-22 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: R100 J069 Z349 Z348 O021 N049 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
+
+==================================================================
+ARCHIVO: URGENCIAS_2026.txt  |  660.1 MB
+UTF-8 válido en primeras líneas: TRUE  | BOM: FALSE 
+Conteo de delimitadores en encabezado: coma=0  pipe=23  tab=0  punto_coma=0 
+Delimitador probable: pipe 
+Línea 1 (cruda): ID|CLUES|fechaalta|EDAD|CVEEDAD|SEXO|ENTRESIDENCIA|MUNRESIDENCIA|DERHAB|TIPOURGENCIA|MOTATE|TIPOCAMA|ENVIADOA|MP|AFECPRIN|IRA|PLANEDA|SOBRESEDA|fechaingreso|HORASESTANCIA|MES_ESTADISTICO|hora_ingreso|hora_alta|Fecha_Corte 
+Línea 2 (cruda): 1|JCSSA005584|2026-01-12|35|5|2|14|125|1|1|3|3|4|8|Z349|8|8|0|2026-01-12|000:23|1|14:37|15:00|2026-10-15 
+Columnas ( 24 ):
+   ID, CLUES, fechaalta, EDAD, CVEEDAD, SEXO, ENTRESIDENCIA, MUNRESIDENCIA, DERHAB, TIPOURGENCIA, MOTATE, TIPOCAMA, ENVIADOA, MP, AFECPRIN, IRA, PLANEDA, SOBRESEDA, fechaingreso, HORASESTANCIA, MES_ESTADISTICO, hora_ingreso, hora_alta, Fecha_Corte 
+       ID       CLUES  fechaalta   EDAD CVEEDAD   SEXO ENTRESIDENCIA MUNRESIDENCIA DERHAB
+   <char>      <char>     <char> <char>  <char> <char>        <char>        <char> <char>
+1:      1 JCSSA005584 2026-01-12     35       5      2            14           125      1
+2:      2 JCSSA008401 2026-01-08      8       5      1            14           042      0
+3:      3 JCSSA008430 2026-01-02     18       5      2            14           035     14
+   TIPOURGENCIA MOTATE TIPOCAMA ENVIADOA     MP AFECPRIN    IRA PLANEDA SOBRESEDA
+         <char> <char>   <char>   <char> <char>   <char> <char>  <char>    <char>
+1:            1      3        3        4      8     Z349      8       8         0
+2:            2      4        3        4      8     J00X      8       8         0
+3:            2      3        3        4      8     Z349      8       8         0
+   fechaingreso HORASESTANCIA MES_ESTADISTICO hora_ingreso hora_alta Fecha_Corte
+         <char>        <char>          <char>       <char>    <char>      <char>
+1:   2026-01-12        000:23               1        14:37     15:00  2026-10-15
+2:   2026-01-08        000:09               1        10:58     11:07  2026-10-15
+3:   2026-01-02        000:25               1        22:45     23:10  2026-10-15
+Posibles CLUES: CLUES 
+Posibles fechas: fechaalta fechaingreso Fecha_Corte 
+    fechaalta ejemplos: 2026-01-12 2026-01-08 2026-01-02 2026-01-11 
+    fechaingreso ejemplos: 2026-01-12 2026-01-08 2026-01-02 2026-01-11 
+    Fecha_Corte ejemplos: 2026-10-15 
+Posibles diagnóstico: AFECPRIN 
+    AFECPRIN ejemplos: Z349 J00X O268 K575 R509 O149 
+Posibles edad: EDAD CVEEDAD  | entidad: ENTRESIDENCIA 
