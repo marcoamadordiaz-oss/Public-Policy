@@ -1,0 +1,10 @@
+geopandas==1.2.1
+joblib
+jupyter
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+rasterio==1.5.2
+rasterstats==0.23.0
+scikit-learn==1.10.0
+statsmodels==0.15.0

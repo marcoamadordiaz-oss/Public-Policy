@@ -1,0 +1,758 @@
+clave,nombre,region,sin_disponibilidad,prob_esperada
+101,Tijuana,1,0,0.316
+102,Descanso-Los Médanos,1,0,0.171
+103,Guadalupe,1,0,0.127
+104,Ensenada-El Gallo,1,0,0.153
+105,San Carlos,1,0,0.169
+106,Maneadero-Las Ánimas,1,0,0.091
+107,Santo Tomás,1,0,0.075
+108,San Vicente,1,0,0.159
+109,Los Cochis-El Salado,1,0,0.139
+110,San Rafael,1,0,0.132
+111,San Telmo,1,0,0.057
+112,Santo Domingo,1,0,0.15
+113,San Quintín,1,0,0.061
+114,San Simón,1,0,0.121
+115,El Socorro,1,0,0.028
+116,El Rosario,1,0,0.116
+201,Santa Catarina,2,0,0.146
+202,La Bocana,2,0,0.137
+203,Jaraguay,2,0,0.049
+204,San José,2,0,0.048
+205,Chapala,2,0,0.072
+206,Boca del Carrizo,2,0,0.057
+207,San Andrés,2,0,0.133
+208,Santo Dominguito,2,0,0.14
+209,Rosarito,2,0,0.059
+210,San Miguel,2,0,0.072
+211,Paraíso,2,0,0.079
+212,San Luis,2,0,0.242
+213,El Arco,2,0,0.123
+214,Vizcaíno,2,0,0.345
+215,Punta Eugenia,2,0,0.23
+216,San Ignacio,2,0,0.342
+301,La Purísima,3,0,0.221
+302,Mezquital Seco,3,0,0.089
+303,Santo Domingo,3,0,0.253
+304,Bramonas,3,0,0.295
+305,Santa Rita,3,0,0.095
+306,Las Pocitas-San Hilario,3,0,0.092
+307,Conejos-Los Viejos,3,0,0.069
+308,Melitón Albañez,3,0,0.053
+309,La Matanza,3,0,0.176
+310,Cañada Honda,3,0,0.053
+311,Todos Santos,3,1,0.088
+312,Pescaderos,3,0,0.227
+313,Plutarco E. Calles,3,0,0.08
+314,Migriño,3,0,0.122
+315,El Carrizal,3,0,0.063
+401,Cerrada Laguna Salada,4,0,0.327
+402,El Borrego,4,0,0.472
+403,Cerrada Santa Clara,4,0,0.274
+404,Bahía San Felipe,4,0,0.173
+405,Huatamote,4,0,0.282
+406,San Fermín,4,0,0.363
+407,Agua Dulce,4,0,0.346
+408,Agua Grande,4,0,0.357
+501,La Palma,5,0,0.037
+502,Calamajue,5,0,0.041
+503,Asamblea,5,0,0.11
+504,Tepetate,5,0,0.179
+505,San Pedro,5,0,0.205
+506,El Alambrado,5,0,0.13
+507,El Infiernito,5,0,0.102
+508,Mulegé,5,0,0.05
+509,San Marcos-Palo Verde,5,0,0.037
+510,San Bruno,5,0,0.116
+511,San Lucas,5,0,0.117
+512,Santa Agueda,5,0,0.104
+513,Santa Rosalía,5,0,0.119
+514,Las Vírgenes,5,0,0.045
+515,Paralelo 28,5,0,0.046
+601,San Lucas,6,0,0.226
+602,San José del Cabo,6,0,0.278
+603,Cabo Pulmo,6,0,0.078
+604,Santiago,6,0,0.195
+605,San Bartolo,6,0,0.104
+606,Los Planes,6,0,0.103
+607,La Paz,6,0,0.185
+608,El Coyote,6,0,0.099
+609,Alfredo B. Bonfil,6,0,0.052
+610,Tepentú,6,0,0.056
+611,Loreto,6,0,0.146
+612,San Juan B. Londó,6,0,0.05
+613,Rosarito,6,0,0.043
+614,Bahía Concepción,6,0,0.03
+701,Río Colorado,7,0,0.614
+702,Río Santa Cruz,7,0,0.061
+703,Río San Pedro,7,0,0.082
+704,Arroyo Los Nogales,7,0,0.26
+801,Río Sonoyta 1,8,1,0.161
+802,Río Sonoyta 2,8,1,0.471
+803,Arroyo Cocóspera,8,1,0.085
+804,Río Magdalena,8,1,0.341
+805,Río Concepción,8,1,0.313
+806,Valle de San Luis,8,1,0.522
+807,Los Vidrios 1,8,1,0.459
+808,Los Vidrios 2,8,1,0.331
+809,Arivaipa - Puerto Libertad,8,1,0.231
+901,Río Sonora 1,9,1,0.361
+902,Río San Miguel,9,1,0.222
+903,Río Sonora 2,9,1,0.359
+904,Río Sonora 3,9,1,0.518
+905,Río Mátape 1,9,0,0.205
+906,Río Mátape 2,9,0,0.305
+907,Río Bavispe,9,0,0.325
+908,Río Yaqui 1,9,0,0.304
+909,Río Yaqui 2,9,0,0.366
+910,Río Yaqui 3,9,0,0.416
+911,Arroyo Cocoraque 1,9,0,0.091
+912,Arroyo Cocoraque 2,9,0,0.071
+913,Río Mayo 1,9,0,0.227
+914,Arroyo Quiriego,9,0,0.098
+915,Río Mayo 2,9,0,0.096
+916,Río Mayo 3,9,0,0.404
+1001,Río Habitas,10,0,0.028
+1002,Río Elota,10,0,0.038
+1003,Río Quelite 1,10,0,0.019
+1004,Río Quelite 2,10,0,0.059
+1005,Río Mocorito 1,10,0,0.037
+1006,Río Mocorito 2,10,0,0.11
+1007,Río San Lorenzo 1,10,0,0.194
+1008,Río San Lorenzo 2,10,0,0.043
+1009,Río Humaya,10,0,0.239
+1010,Río Tamazula,10,0,0.126
+1011,Río Culiacán,10,0,0.268
+1012,Río Fuerte 1,10,0,0.326
+1013,Río Choix,10,0,0.022
+1014,Arroyo Alamos,10,0,0.057
+1015,Río Fuerte 2,10,0,0.288
+1016,Río Piaxtla 1,10,0,0.158
+1017,Río Piaxtla 2,10,0,0.054
+1018,Río Sinaloa 1,10,0,0.226
+1019,Arroyo Ocoroni,10,0,0.065
+1020,Arroyo Cabrera,10,0,0.039
+1021,Río Sinaloa 2,10,0,0.327
+1022,Río Pericos 1,10,0,0.043
+1023,Río Pericos 2,10,0,0.045
+1024,Grupo de Corrientes Agiabampo,10,0,0.238
+1025,Grupo de Corrientes Topolobampo,10,0,0.297
+1026,Grupo de Corrientes Huyaqui,10,0,0.049
+1027,Grupo de Corrientes Reforma,10,0,0.046
+1028,Grupo de Corrientes Pabellones,10,0,0.136
+1029,Grupo de Corrientes Tempehuaya,10,0,0.04
+1030,Grupo de Corrientes Altata,10,0,0.08
+1101,Río Cañas 1,11,0,0.026
+1102,Río Cañas 2,11,0,0.038
+1103,Laguna de Santiaguillo,11,0,0.072
+1104,La Tapona,11,0,0.071
+1105,Río La Sauceda,11,0,0.081
+1106,Río El Tunal,11,0,0.169
+1107,Río Santiago Bayacora,11,0,0.098
+1108,Río Durango,11,0,0.478
+1109,Río Poanas,11,0,0.04
+1110,Río Suchil,11,0,0.069
+1111,Río Graseros,11,0,0.075
+1112,Río San Pedro-Mezquital,11,0,0.269
+1113,Río San Pedro-Desembocadura,11,0,0.004
+1114,Río Baluarte 1,11,0,0.135
+1115,Río Baluarte 2,11,0,0.082
+1116,Río Presidio 1,11,0,0.191
+1117,Río Presidio 2,11,0,0.061
+1118,Río Acaponeta 1,11,0,0.153
+1119,Río Acaponeta 2,11,0,0.1
+1120,Río Rosa Morada 1,11,0,0.013
+1121,Río Rosa Morada 2,11,0,0.01
+1122,Río Bejuco 1,11,0,0.004
+1123,Río Bejuco 2,11,0,0.012
+1124,Grupo de Corrientes Mazatlán,11,0,0.175
+1125,Grupo de Corrientes Huizache,11,0,0.017
+1126,Grupo de Corrientes Marismas Nacionales,11,0,0.033
+1201,Río Lerma 1,12,1,0.234
+1202,Río La Gavia,12,1,0.243
+1203,Río Jaltepec,12,1,0.274
+1204,Río Lerma 2,12,1,0.303
+1205,Río Lerma 3,12,1,0.34
+1206,Río Lerma 4,12,1,0.278
+1207,Río La Laja 1,12,1,0.394
+1208,Río Querétaro,12,1,0.225
+1209,Río La Laja 2,12,1,0.279
+1210,Laguna  de Yuriria,12,1,0.245
+1211,Río Turbio,12,1,0.334
+1212,Río Angulo,12,1,0.176
+1213,Río Lerma 5,12,1,0.528
+1214,Río Lerma 6,12,1,0.24
+1215,Río Zula,12,1,0.167
+1216,Río Duero,12,1,0.212
+1217,Río Lerma 7,12,1,0.555
+1218,Lago de Pátzcuaro,12,1,0.236
+1219,Lago de Cuitzeo,12,1,0.474
+1220,Río San Pedro,12,0,0.279
+1221,Presa Calles,12,0,0.156
+1222,Presa El Niágara,12,0,0.25
+1223,Presa El Cuarenta,12,0,0.166
+1224,Río de Lagos,12,0,0.316
+1225,Presa Ajojucar,12,0,0.215
+1226,Río Grande,12,0,0.169
+1227,Río Encarnación,12,0,0.279
+1228,Río Aguascalientes,12,0,0.217
+1229,Río San Miguel,12,0,0.214
+1230,Río del Valle,12,0,0.16
+1231,Río Verde 1,12,0,0.207
+1232,Río Verde 2,12,0,0.152
+1233,Río Palomas,12,0,0.234
+1234,Presa El Chique,12,0,0.159
+1235,Río Juchipila 1,12,0,0.326
+1236,Río Juchipila 2,12,0,0.152
+1237,Río Santiago 1,12,0,0.356
+1238,Río Santiago 2,12,0,0.193
+1239,Presa Santa Rosa,12,0,0.113
+1240,Río Santiago 3,12,0,0.076
+1241,Río Tepetongo,12,0,0.316
+1242,Río Tlaltenango,12,0,0.17
+1243,Arroyo Lobatos,12,0,0.186
+1244,Río Bolaños 1,12,0,0.348
+1245,Río Bolaños 2,12,0,0.221
+1246,Río San Juan,12,0,0.29
+1247,Río Atengo,12,0,0.371
+1248,Río Jesús María,12,0,0.217
+1249,Río Huaynamota,12,0,0.065
+1250,Río Santiago 4,12,0,0.053
+1251,Río Santiago 5,12,0,0.037
+1252,Río Santiago 6,12,0,0.024
+1253,Laguna Villa Corona A,12,1,0.221
+1254,Laguna Villa Corona B,12,1,0.197
+1255,Laguna San Marcos-Zacoalco,12,1,0.152
+1256,Laguna de Sayula A,12,1,0.124
+1257,Laguna de Sayula B,12,1,0.138
+1258,Laguna de Zapotlán,12,0,0.215
+1301,Ixtapa,13,0,0.004
+1302,Pitillal,13,0,0.17
+1303,Cuale,13,0,0.147
+1304,San Blas,13,0,0.002
+1305,Huicicila,13,0,0.025
+1306,Tecomala,13,0,0.011
+1401,Salado,14,0,0.373
+1402,Cocula,14,0,0.344
+1403,Ahuacatlán,14,0,0.081
+1404,Atenguillo,14,0,0.099
+1405,Ameca Pijinto,14,0,0.05
+1406,Ameca Ixtapa A,14,0,0.017
+1407,Talpa,14,0,0.088
+1408,Mascota,14,0,0.104
+1409,Ameca Ixtapa B,14,0,0.061
+1501,Río Tecolotán,15,0,0.023
+1502,Río Ipala,15,0,0.017
+1503,Río María García,15,0,0.006
+1504,Río Tomatlán A,15,0,0.012
+1505,Río Tomatlán B,15,0,0.013
+1506,Río San Nicolás A,15,0,0.013
+1507,Río San Nicolás B,15,0,0.014
+1508,Río Cuitzmala,15,0,0.003
+1509,Río Purificación,15,0,0.006
+1510,Río Marabasco A,15,0,0.028
+1511,Río Marabasco B,15,0,0.064
+1601,Tacotán,16,0,0.121
+1602,Corcovado,16,0,0.218
+1603,Las Piedras,16,0,0.136
+1604,El Rosario,16,0,0.147
+1605,Canoas,16,0,0.072
+1606,Armería,16,0,0.357
+1607,Quito,16,0,0.318
+1608,Barreras,16,0,0.046
+1609,Coahuayana 1,16,0,0.058
+1610,Coahuayana 2,16,0,0.183
+1701,Ríos Aquila-Ostuta,17,0,0.005
+1702,Río Coalcomán,17,0,0.051
+1703,Ríos Marmeyera-Tupitina,17,0,0.009
+1704,Río Nexpa,17,0,0.042
+1705,Río Chula,17,0,0.007
+1706,Río Acapilcan,17,0,0.023
+1801,Río Alto Atoyac,18,1,0.451
+1802,Río Amacuzac,18,1,0.254
+1803,Río Tlapaneco,18,1,0.065
+1804,Río Nexapa,18,1,0.324
+1805,Río Mixteco,18,1,0.381
+1806,Río Bajo Atoyac,18,1,0.441
+1807,Río Cutzamala,18,1,0.164
+1808,Río Medio Balsas,18,1,0.068
+1809,Río Cupatitzio,18,1,0.195
+1810,Río Tacámbaro,18,1,0.048
+1811,Río Tepalcatepec,18,1,0.132
+1812,Río Bajo Balsas,18,0,0.063
+1813,Río Paracho-Nahuatzen,18,1,0.201
+1814,Río Zirahuén,18,1,0.24
+1815,Río Libres Oriental,18,1,0.429
+1901,Río Cofradía,19,0,0.023
+1902,Río La Unión 1,19,0,0.005
+1903,Río La Unión 2,19,0,0.052
+1904,Río Pontla,19,0,0.013
+1905,Río Ixtapa 1,19,0,0.025
+1906,Río Ixtapa 2,19,0,0.165
+1907,Río Zihuatanejo,19,0,0.167
+1908,Río San Jeronimito,19,0,0.002
+1909,Río Petatlán 1,19,0,0.0
+1910,Río Petatlán 2,19,0,0.14
+1911,Río Tule,19,0,0.038
+1912,Río Coyuquilla 1,19,0,0.006
+1913,Río Coyuquilla 2,19,0,0.076
+1914,Río Porvenir,19,0,0.05
+1915,Río San Luis 1,19,0,0.006
+1916,Río San Luis 2,19,0,0.175
+1917,Laguna de Nuxco,19,0,0.033
+1918,Río Tecpan 1,19,0,0.008
+1919,Río Tecpan 2,19,0,0.115
+1920,Río El Tular,19,0,0.046
+1921,Río Atoyac 1,19,0,0.017
+1922,Río Atoyac 2,19,0,0.169
+1923,Arroyo Cacaluta,19,0,0.047
+1924,Río Coyuca 1,19,0,0.003
+1925,Río Coyuca 2,19,0,0.165
+1926,Laguna de Coyuca,19,0,0.048
+1927,Río La Sabana 1,19,0,0.003
+1928,Río La Sabana 2,19,0,0.048
+2001,Río Papagayo 1,20,0,0.009
+2002,Río Petaquillas,20,0,0.169
+2003,Río Omitlán,20,0,0.06
+2004,Río Papagayo 2,20,0,0.003
+2005,Río Papagayo 3,20,0,0.003
+2006,Río Papagayo 4,20,0,0.004
+2007,Río Cortés,20,0,0.007
+2008,Río Nexpa 1,20,0,0.002
+2009,Río Nexpa 2,20,0,0.011
+2010,Río Copala,20,0,0.002
+2011,Río Marquelia 1,20,0,0.001
+2012,Río Marquelia 2,20,0,0.007
+2013,Río Quetzala,20,0,0.02
+2014,Río Infiernillo,20,0,0.032
+2015,Río Santa Catarina,20,0,0.001
+2016,Río Ometepec 1,20,0,0.003
+2017,Río Ometepec 2,20,0,0.008
+2018,Río Ometepec 3,20,0,0.011
+2019,Río Cortijos 1,20,0,0.003
+2020,Río Cortijos 2,20,0,0.005
+2021,Río Cortijos 3,20,0,0.007
+2022,Río Cortijos 4,20,0,0.005
+2023,Río Ometepec 4,20,0,0.01
+2024,Río La Arena 1,20,0,0.004
+2025,Río La Arena 2,20,0,0.004
+2026,Laguna de Corralero,20,0,0.007
+2027,Río La Arena 3,20,0,0.005
+2028,Río Atoyac-Salado,20,0,0.309
+2029,Río Atoyac-Tlapacoyan,20,0,0.482
+2030,Río Sordo-Yolotepec,20,0,0.159
+2031,Río Atoyac-Paso de la Reina,20,0,0.124
+2032,Río Verde,20,0,0.001
+2101,Río San Francisco,21,0,0.033
+2102,Río Grande,21,0,0.008
+2103,Río Manialtepec,21,0,0.146
+2104,Río Colotepec 1,21,0,0.025
+2105,Río Colotepec 2,21,0,0.061
+2106,Río Cozoaltepec 1,21,0,0.048
+2107,Río Cozoaltepec 2,21,0,0.043
+2108,Río Tonameca 1,21,0,0.017
+2109,Río Tonameca 2,21,0,0.126
+2110,Río Copalita 1,21,0,0.019
+2111,Río Copalita 2,21,0,0.017
+2112,Río Coyula,21,0,0.01
+2113,Río Zimatán 1,21,0,0.037
+2114,Río Zimatán 2,21,0,0.038
+2115,Río Ayuta 1,21,0,0.041
+2116,Río Ayuta 2,21,0,0.032
+2117,Río Astata 1,21,0,0.059
+2118,Río Astata 2,21,0,0.061
+2119,Río Mazatán,21,0,0.073
+2201,Río San Antonio,22,0,0.266
+2202,Río San Tequisistlán,22,0,0.12
+2203,Río Tehuantepec 1,22,0,0.078
+2204,Río Tehuantepec 2,22,0,0.198
+2205,Río Los Perros 1,22,0,0.044
+2206,Río Los Perros 2,22,0,0.127
+2207,Río Estancado,22,0,0.02
+2208,Río Espíritu Santo 1,22,0,0.025
+2209,Río Espíritu Santo 2,22,0,0.141
+2210,Río Cazadero,22,0,0.029
+2211,Río Niltepec 1,22,0,0.034
+2212,Río Niltepec 2,22,0,0.032
+2213,Río Ostuta 1,22,0,0.018
+2214,Río Zanatepec,22,0,0.017
+2215,Río Ostuta 2,22,0,0.024
+2301,Laguna Mar Muerto A,23,0,0.019
+2302,Tapanatepec,23,0,0.018
+2303,Laguna Mar Muerto B,23,0,0.004
+2304,Las Arenas,23,0,0.01
+2305,La Punta,23,0,0.007
+2306,Laguna Mar Muerto C,23,0,0.007
+2307,Sanatenco,23,0,0.007
+2308,Laguna de La Joya,23,0,0.01
+2309,Jesús,23,0,0.004
+2310,El Porvenir,23,0,0.004
+2311,San Diego,23,0,0.006
+2312,Pijijiapan,23,0,0.004
+2313,Margaritas y Coapa,23,0,0.008
+2314,Novillero Alto,23,0,0.0
+2315,Sesecapa,23,0,0.002
+2316,Cacaluta,23,0,0.004
+2317,Laguna del Viejo y Temblader,23,0,0.002
+2318,Despoblado,23,0,0.001
+2319,Huixtla,23,0,0.006
+2320,Huehuetán,23,0,0.005
+2321,Coatán,23,0,0.052
+2322,Puerto Madero,23,0,0.04
+2323,Cahuacán,23,0,0.049
+2324,Cozoloapan,23,0,0.008
+2325,Suchiate,23,0,0.038
+2401,Río Bravo 1,24,1,0.207
+2402,Río Bravo 2,24,1,0.06
+2403,Río Florido 1,24,1,0.069
+2404,Río Florido 2,24,1,0.034
+2405,Río Florido 3,24,1,0.163
+2406,Río Parral,24,1,0.168
+2407,Río Balleza,24,1,0.153
+2408,Río Conchos 1,24,1,0.199
+2409,Río Conchos 2,24,1,0.254
+2410,Río Conchos 3,24,1,0.555
+2411,Río Conchos 4,24,1,0.073
+2412,Río San Pedro,24,1,0.12
+2413,Río Chuviscar,24,1,0.08
+2414,Río Bravo 3,24,1,0.142
+2415,Río Bravo 4,24,1,0.251
+2416,Río Bravo 5,24,1,0.265
+2417,Río Bravo 6,24,1,0.2
+2418,Arroyo de las Vacas,24,1,0.139
+2419,Río San Diego,24,1,0.185
+2420,Río Bravo 7,24,1,0.19
+2421,Río San Rodrigo,24,1,0.113
+2422,Río Bravo 8,24,1,0.142
+2423,Río Escondido,24,1,0.197
+2424,Río Bravo 9,24,1,0.213
+2425,Río Bravo 10,24,1,0.308
+2426,Río Sabinas,24,1,0.258
+2427,Río Nadadores,24,1,0.287
+2428,Río Salado,24,1,0.356
+2429,Río Bravo 11,24,1,0.29
+2430,Río Álamo,24,1,0.298
+2431,Río Salinas,24,1,0.261
+2432,Río Pesquería,24,1,0.321
+2433,Río San Juan 1,24,1,0.399
+2434,Río San Juan 2,24,1,0.111
+2435,Río San Juan 3,24,1,0.146
+2436,Río Bravo 12,24,1,0.159
+2437,Río Bravo 13,24,1,0.315
+2501,Río Pilón 1,25,1,0.167
+2502,Río Pilón 2,25,1,0.113
+2503,Río Blanco,25,1,0.308
+2504,Río San Antonio,25,1,0.121
+2505,Río Purificación 1,25,1,0.085
+2506,Río Purificación 2,25,1,0.143
+2507,Río Corona,25,1,0.171
+2508,Arroyo Grande,25,1,0.09
+2509,Área no aforada,25,1,0.446
+2510,Río Soto La Marina 1,25,0,0.194
+2511,Río Soto La Marina 2,25,0,0.311
+2512,Río Palmas,25,0,0.066
+2513,Río Soto La Marina 3,25,0,0.131
+2514,Laguna Morales,25,0,0.049
+2515,Tepehuajes,25,0,0.052
+2516,Barra de Ostiones,25,0,0.068
+2517,Barra Carrizos,25,0,0.056
+2518,Barra de San Vicente,25,0,0.047
+2519,Río San Rafael 1,25,0,0.058
+2520,Río San Rafael 2,25,0,0.04
+2521,Río San Rafael 3,25,0,0.041
+2522,Río Tigre 1,25,0,0.033
+2523,Río Tigre 2,25,0,0.031
+2524,Río Barberena 1,25,0,0.019
+2525,Río Barberena 2,25,0,0.021
+2526,Laguna San Andrés,25,0,0.031
+2527,Laguna Las Marismas,25,0,0.111
+2528,Río Potosí 1,25,0,0.388
+2529,Río Potosí 2,25,0,0.118
+2530,Río Camacho,25,0,0.151
+2531,Río Pablillo 1,25,0,0.157
+2532,Río Pablillo 2,25,0,0.247
+2533,Arroyo Los Anegados o Conchos 2,25,0,0.119
+2534,Río Conchos,25,0,0.125
+2535,Río San Lorenzo,25,0,0.482
+2536,Río Burgos,25,0,0.29
+2537,Río San Fernando 1,25,0,0.45
+2538,Arroyo Chorreras o Las Norias,25,0,0.429
+2539,Río San Fernando 2,25,0,0.157
+2540,Laguna Madre Norte,25,0,0.334
+2541,Barra Jesús María,25,0,0.242
+2542,Arroyos Chapote-Temascal,25,0,0.441
+2543,Arroyos Olivares-Paxtle,25,0,0.327
+2544,Arroyos La Misión-Santa Rosa,25,0,0.37
+2545,Arroyos Calanche-Venados,25,0,0.226
+2601,Arroyo Zarco,26,1,0.212
+2602,Río Ñado,26,0,0.229
+2603,Río Galindo,26,1,0.284
+2604,Río San Juan 1,26,0,0.209
+2605,Río Tecozautla,26,0,0.216
+2606,Río  San Juan 2,26,0,0.266
+2607,Río Grande de Tulancingo,26,0,0.291
+2608,Río Metztitlán 1,26,0,0.191
+2609,Río Metzquititlán,26,0,0.124
+2610,Río Metztitlán 2,26,0,0.144
+2611,Río Amajaque,26,0,0.229
+2612,Río Claro,26,0,0.034
+2613,Río Amajac,26,0,0.112
+2614,Río Calabozo,26,0,0.044
+2615,Río Los Hules,26,0,0.037
+2616,Río Tempoal 1,26,0,0.013
+2617,Río San Pedro,26,0,0.011
+2618,Río Tempoal 2,26,0,0.003
+2619,Río Verde 1,26,0,0.294
+2620,Río Verde 2,26,0,0.656
+2621,Río Verde 3,26,0,0.352
+2622,Arroyo El Puerquito o San Bartolo,26,0,0.217
+2623,Arroyo Altamira,26,0,0.159
+2624,Río Santa María 1,26,0,0.215
+2625,Río Santa María 2,26,0,0.353
+2626,Río Santa María 3,26,0,0.408
+2627,Río Tamasopo 1,26,0,0.227
+2628,Río Tamasopo 2,26,0,0.034
+2629,Río Gallinas,26,0,0.052
+2630,Río El Salto,26,0,0.033
+2631,Río Valles,26,0,0.004
+2632,Río Tampaón 1,26,0,0.011
+2633,Río Choy,26,0,0.06
+2634,Río Coy 1,26,0,0.01
+2635,Río Coy 2,26,0,0.007
+2636,Río Tampaón 2,26,0,0.047
+2637,Río Victoria,26,0,0.265
+2638,Río Tolimán,26,0,0.232
+2639,Río Extoraz,26,0,0.25
+2640,Embalse Zimapán,26,0,0.203
+2641,Río Moctezuma 1,26,0,0.252
+2642,Río Moctezuma 2,26,0,0.123
+2643,Río Tancuilín,26,0,0.064
+2644,Río Huichihuayán,26,0,0.009
+2645,Río Moctezuma 3,26,0,0.008
+2646,Río Moctezuma 4,26,0,0.048
+2647,Río Jaumave-Chihue,26,0,0.456
+2648,Río Guayalejo 1,26,0,0.304
+2649,Río Guayalejo 2,26,0,0.073
+2650,Río Sabinas,26,0,0.063
+2651,Río Comandante 1,26,0,0.056
+2652,Río Comandante 2,26,0,0.036
+2653,Río Mante,26,0,0.06
+2654,Río Guayalejo 3,26,0,0.048
+2655,Arroyo el Cojo,26,0,0.037
+2656,Río Tantoán,26,0,0.038
+2657,Río Guayalejo 4,26,0,0.068
+2658,Río Tamesí,26,0,0.094
+2659,Río Moctezuma 5,26,0,0.034
+2660,Río Chicayán 1,26,0,0.049
+2661,Río Chicayán 2,26,0,0.034
+2662,Río Pánuco 1,26,0,0.043
+2663,Arroyo Tamacuil o La Llave,26,0,0.045
+2664,Río Pánuco 2,26,0,0.109
+2665,Xochimilco,26,0,0.244
+2666,Río La Compañía,26,0,0.244
+2667,Tochac-Tecocomulco,26,0,0.203
+2668,Río de Las Avenidas de Pachuca,26,0,0.293
+2669,Texcoco,26,0,0.251
+2670,Ciudad de México,26,0,0.242
+2671,Río Cuautitlán,26,0,0.246
+2672,Presa Requena,26,0,0.246
+2673,Presa Endhó,26,0,0.276
+2674,Río Salado,26,0,0.258
+2675,Río Actopan,26,0,0.331
+2676,Río Alfajayucan,26,0,0.186
+2677,Río Tula,26,0,0.29
+2701,Río  Cucharas,27,0,0.02
+2702,Río  Tancochín,27,0,0.021
+2703,Arroyo La Piedra o La Laja,27,0,0.014
+2704,Arroyo Carbajal,27,0,0.012
+2705,Estero Galindo,27,0,0.01
+2706,Río Tuxpan,27,0,0.101
+2707,Río Cazones,27,0,0.143
+2708,Río Tecolutla,27,0,0.195
+2709,Río Nautla,27,0,0.261
+2710,Río Misantla,27,0,0.183
+2711,Río Colipa,27,0,0.172
+2712,Llanuras de Tuxpan,27,0,0.082
+2801,Río Salado,28,0,0.616
+2802,Río Grande,28,0,0.204
+2803,Río Trinidad,28,0,0.099
+2804,Río Valle Nacional,28,0,0.018
+2805,Río Playa Vicente,28,0,0.14
+2806,Río Santo Domingo,28,0,0.019
+2807,Río Tonto,28,0,0.26
+2808,Río Blanco,28,0,0.2
+2809,Río San Juan,28,0,0.15
+2810,Río Tesechoacán,28,0,0.004
+2811,Río Papaloapan,28,0,0.032
+2812,Llanuras de Papaloapan,28,0,0.139
+2813,Río Actopan,28,0,0.089
+2814,Río La Antigua,28,0,0.258
+2815,Río Jamapa,28,0,0.052
+2816,Río Cotaxtla,28,0,0.035
+2817,Jamapa-Cotaxtla,28,0,0.036
+2818,Llanuras de Actopan,28,0,0.003
+2901,Zanapa,29,0,0.078
+2902,Tancochapa Alto,29,0,0.072
+2903,Poza Crispín,29,0,0.071
+2904,Coacajapa,29,0,0.062
+2905,Tancochapa Bajo,29,0,0.05
+2906,Tonalá,29,0,0.055
+2907,Santa Anita,29,0,0.058
+2908,Laguna del Carmen,29,0,0.053
+2909,Laguna Machona,29,0,0.057
+2910,Alto Río Coatzacoalcos,29,0,0.088
+2911,Bajo Río Coatzacoalcos,29,0,0.069
+2912,Alto Río Uxpanapa,29,0,0.114
+2913,Bajo Río Uxpanapa,29,0,0.033
+2914,Río Huazuntlán,29,0,0.042
+2915,Llanuras de Coatzacoalcos,29,0,0.039
+3001,Lagartero,30,0,0.007
+3002,Yayahuita,30,0,0.023
+3003,Zacualpa,30,0,0.074
+3004,Papizaca,30,0,0.226
+3005,Presa La Concordia,30,0,0.009
+3006,Selegua,30,0,0.004
+3007,San Miguel,30,0,0.107
+3008,La Concordia,30,0,0.0
+3009,Aguacatenco,30,0,0.105
+3010,Aguzarca,30,0,0.004
+3011,San Pedro,30,0,0.004
+3012,Grande o Salinas,30,0,0.005
+3013,Presa La Angostura,30,0,0.007
+3014,Hondo,30,0,0.186
+3015,Tuxtla Gutiérrez,30,1,0.054
+3016,Suchiapa,30,0,0.054
+3017,Santo Domingo,30,0,0.022
+3018,Presa Chicoasén,30,0,0.114
+3019,Chicoasén,30,0,0.072
+3020,Encajonado,30,0,0.082
+3021,Cintalapa,30,0,0.108
+3022,Soyatenco,30,0,0.01
+3023,Alto Grijalva,30,0,0.063
+3024,De La Venta,30,0,0.013
+3025,Chapopote,30,0,0.053
+3026,Presa Nezahualcóyotl,30,0,0.131
+3027,Tzimbac,30,0,0.241
+3028,Zayula,30,0,0.256
+3029,Presa Peñitas,30,0,0.122
+3030,Paredón,30,0,0.125
+3031,Platanar,30,0,0.123
+3032,Mezcalapa,30,0,0.126
+3033,El Carrizal,30,0,0.144
+3034,Tabasquillo,30,0,0.136
+3035,Cunduacán,30,0,0.133
+3036,Samaría,30,0,0.147
+3037,Caxcuchapa,30,0,0.085
+3038,Basca,30,0,0.125
+3039,Yashijá,30,0,0.258
+3040,Shumulá,30,0,0.293
+3041,Puxcatán,30,0,0.235
+3042,Chacté,30,0,0.118
+3043,De los Plátanos,30,0,0.136
+3044,Tulijá,30,0,0.126
+3045,Macuxpana,30,0,0.121
+3046,Almendro,30,0,0.244
+3047,Chilapa,30,0,0.159
+3048,Tacotalpa,30,0,0.134
+3049,Chilapilla,30,0,0.137
+3050,De La Sierra,30,0,0.119
+3051,Pichucalco,30,0,0.121
+3052,Viejo Mezcalapa,30,0,0.138
+3053,Azul,30,0,0.092
+3054,Tzanconeja,30,0,0.052
+3055,Perlas,30,0,0.058
+3056,Comitán,30,0,0.109
+3057,Margaritas,30,0,0.081
+3058,Jatate,30,0,0.076
+3059,Ixcán,30,0,0.028
+3060,Chajul,30,0,0.057
+3061,Lacanjá,30,0,0.045
+3062,San Pedro,30,0,0.028
+3063,Laguna Miramar,30,0,0.02
+3064,Euseba,30,0,0.052
+3065,Caliente,30,0,0.06
+3066,Seco,30,0,0.067
+3067,Santo Domingo,30,0,0.087
+3068,Lacantún,30,0,0.037
+3069,San Pedro,30,0,0.086
+3070,Chixoy,30,0,0.133
+3071,Chocaljah,30,0,0.058
+3072,Chacamax,30,0,0.137
+3073,Usumacinta,30,0,0.15
+3074,Grijalva,30,0,0.14
+3075,Palizada,30,0,0.051
+3076,San Pedro y San Pablo,30,0,0.052
+3077,Laguna del Este,30,0,0.042
+3078,Laguna de Términos,30,0,0.03
+3079,Mamatel,30,0,0.04
+3080,Cumpan,30,0,0.065
+3081,Laguna del Pom y Atasta,30,0,0.047
+3082,Alto Río Candelaria,30,0,0.089
+3083,Bajo Río Candelaria,30,0,0.046
+3101,Río Champotón 1,31,0,0.002
+3102,Río Champotón 2,31,0,0.002
+3103,Campeche,31,1,0.004
+3104,Arroyo Siho,31,0,0.0
+3105,Calakmul,31,0,0.133
+3106,Vicente Guerrero,31,1,0.0
+3107,La Malinche,31,0,0.017
+3201,Yucatán,32,0,0.14
+3202,Río Verde,32,0,0.079
+3301,Río Escondido,33,0,0.076
+3302,Agua Dulce,33,0,0.008
+3303,Arroyo Azul,33,0,0.029
+3304,Laguna Bacalar,33,0,0.133
+3305,Chinchancanab,33,0,0.134
+3306,Chunyaxche,33,0,0.04
+3401,Río Casas Grandes 1,34,0,0.293
+3402,Río Casas Grandes 2,34,0,0.282
+3403,Hacienda San Francisco-Juguete-Madero-Palomas,34,0,0.253
+3404,Laguna de Babicora,34,0,0.183
+3405,Río Santa María 1,34,1,0.315
+3406,Río Santa María 2,34,0,0.289
+3407,Laguna El Sabinal,34,0,0.122
+3408,Desierto de Samalayuca,34,0,0.273
+3409,Laguna La Vieja,34,0,0.127
+3410,Río del Carmen 1,34,0,0.326
+3411,Río del Carmen 2,34,0,0.308
+3412,Rancho El Cuarenta,34,0,0.072
+3413,Arroyo Roma,34,0,0.072
+3414,Félix U. Gómez,34,0,0.194
+3415,Arroyo El Carrizo,34,0,0.293
+3416,Arroyo El Burro,34,0,0.284
+3417,Laguna de Tarabillas,34,0,0.151
+3418,Laguna El Cuervo,34,0,0.364
+3419,Laguna de Encinillas,34,0,0.29
+3420,Rancho Hormigas-El Diablo,34,0,0.3
+3421,Laguna de Bustillos,34,0,0.328
+3422,Laguna Los Mexicanos,34,0,0.274
+3501,Valle Hundido,35,0,0.362
+3502,Laguna del Rey,35,0,0.406
+3503,Laguna del Guaje-Lipanés,35,0,0.364
+3504,Polvorillos- Arroyo El Marquez,35,0,0.315
+3505,El Llano-Laguna del Milagro,35,0,0.296
+3506,Arroyo La India-Laguna Palomas,35,0,0.295
+3601,Río Sextín,36,0,0.289
+3602,Río Ramos,36,0,0.278
+3603,Presa Lázaro Cárdenas,36,0,0.319
+3604,Agustín Melgar,36,0,0.438
+3605,Presa Francisco Zarco,36,0,0.365
+3606,Los Ángeles,36,0,0.122
+3607,Canal Santa Rosa,36,0,0.538
+3608,Arroyo Cadena,36,0,0.232
+3609,Laguna de Mayrán,36,0,0.404
+3610,Presa Santa Rosa,36,0,0.262
+3611,Presa Leobardo Reynoso,36,0,0.197
+3612,Presa Cazadero,36,0,0.271
+3613,San Francisco,36,0,0.257
+3614,Presa La Flor,36,0,0.425
+3615,Nazareno,36,0,0.351
+3616,Laguna de Viesca,36,0,0.335
+3701,Sierra Madre Oriental,37,0,0.525
+3702,Matehuala,37,0,0.477
+3703,Sierra de Rodríguez,37,0,0.397
+3704,Camacho-Gruñidora,37,0,0.193
+3705,Fresnillo - Yescas,37,0,0.416
+3706,Presa San Pablo y otras,37,0,0.327
+3707,Presa San José - Los Pilares y otras,37,0,0.555
+3708,Sierra Madre,37,0,0.467
