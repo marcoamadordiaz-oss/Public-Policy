@@ -2,7 +2,7 @@
 
 **¿Los días con más contaminación por partículas finas (PM2.5) aumentan las visitas a urgencias por enfermedades respiratorias?**
 
-Este repositorio contiene el análisis cuantitativo de la tesis de Maestría en Políticas Públicas (Escuela de Gobierno y Transformación Pública, Tecnológico de Monterrey) de Marco Antonio Amador Díaz. Une 13 años de registros de urgencias de la Secretaría de Salud con las redes de monitoreo atmosférico y meteorológico de la CDMX en un panel hospital-día, y estima la relación con modelos Poisson con efectos fijos.
+Este repositorio contiene el análisis cuantitativo de un proyecto personal de Maestría en Políticas Públicas (Escuela de Gobierno y Transformación Pública, Tecnológico de Monterrey). Une 13 años de registros de urgencias de la Secretaría de Salud con las redes de monitoreo atmosférico y meteorológico de la CDMX en un panel hospital-día, y estima la relación con modelos Poisson con efectos fijos.
 
 > *English summary:* Hospital-day panel (2012–2024) linking respiratory emergency visits in Mexico City public hospitals (DGIS) to PM2.5 and weather from the city's monitoring networks (SIMAT). Poisson pseudo-maximum likelihood with hospital, year-by-month and day-of-week fixed effects and two-way clustered standard errors.
 
