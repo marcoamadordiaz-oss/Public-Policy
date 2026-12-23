@@ -2,7 +2,7 @@
 
 **Pregunta.** ¿Qué tan desigual es la deficiencia de hierro en niñas y niños de 1 a 11 años según nivel socioeconómico y territorio, y cuánto cambia la respuesta según cómo se mida?
 
-El cuaderno [desigualdad_hierro.ipynb](desigualdad_hierro.ipynb) recorre el estudio paso a paso: combina el texto que explica cada decisión con el código en R, las tablas y las gráficas. GitHub lo muestra completo al abrirlo. Los resultados son asociaciones, no efectos causales.
+El cuaderno [desigualdad_hierro.ipynb](desigualdad_hierro.ipynb) recorre el estudio paso a paso: combina el texto que explica cada decisión con el código en R, las tablas y las gráficas. Los resultados son asociaciones, no efectos causales.
 
 ## Resultados
 - La prevalencia va de 22% a 28% según cómo se trate la inflamación.
